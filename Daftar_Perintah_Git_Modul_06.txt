@@ -1,0 +1,91 @@
+========================================================================
+DAFTAR PERINTAH GIT & GITHUB - TUGAS PRAKTIKUM PBW (MODUL 05 & 06)
+========================================================================
+Nama        : Ridho Dwi Saputra
+Repositori  : https://github.com/USERNAME/tugas-pbw-modul5-6
+(ganti USERNAME dengan username GitHub kamu)
+
+CARA PAKAI:
+- Buka Git Bash di dalam folder tugas_pbw (klik kanan folder > Open Git Bash here)
+- Jalankan perintah SATU PER SATU, urut dari bagian 1
+- Baris yang diawali # adalah penjelasan, jangan diketik
+
+------------------------------------------------------------------------
+0. PERSIAPAN FILE
+------------------------------------------------------------------------
+# Pastikan nama file titik-gitignore benar (bukan _gitignore)
+mv _gitignore .gitignore
+ls -a
+# ls -a : menampilkan semua file termasuk yang diawali titik
+# Jika file sudah bernama .gitignore, lewati perintah mv
+
+------------------------------------------------------------------------
+1. KONFIGURASI IDENTITAS (Sub-bab 6.1) - cukup sekali per komputer
+------------------------------------------------------------------------
+git config --global user.name "Ridho Dwi Saputra"
+git config --global user.email "emailkamu@gmail.com"
+git config --list
+# Ganti emailkamu@gmail.com dengan email akun GitHub kamu
+
+------------------------------------------------------------------------
+2. INISIALISASI REPOSITORI (Sub-bab 6.2)
+------------------------------------------------------------------------
+git init
+git branch -M main
+# git init   : menjadikan folder ini repositori Git
+# branch -M  : memastikan nama cabang utama adalah "main"
+
+------------------------------------------------------------------------
+3. STAGING & COMMIT PERTAMA (Sub-bab 6.2)
+------------------------------------------------------------------------
+git status
+git add .gitignore README.md
+git status
+git commit -m "chore: siapkan repositori dan README awal"
+# git status : melihat file mana yang sudah/belum dilacak
+# git add    : memasukkan file ke staging area
+# git commit : menyimpan snapshot ke riwayat
+
+------------------------------------------------------------------------
+4. BRANCHING: KERJAKAN FITUR DI CABANG TERPISAH (Sub-bab 6.4)
+------------------------------------------------------------------------
+git switch -c feature/halaman-bootstrap
+git add index.html Daftar_Perintah_Git_Modul_06.txt
+git status
+git commit -m "feat: buat halaman perkenalan dengan komponen Bootstrap 5"
+# switch -c : membuat cabang baru sekaligus pindah ke cabang itu
+
+------------------------------------------------------------------------
+5. MERGE KE MAIN & TAG RILIS (Sub-bab 6.3 & 6.4)
+------------------------------------------------------------------------
+git switch main
+git merge feature/halaman-bootstrap
+git tag -a v1.0.0 -m "Rilis versi 1.0.0 tugas Modul 5 dan 6"
+git log --oneline --graph --all
+# merge : menggabungkan cabang fitur ke main
+# tag   : memberi penanda versi rilis
+
+------------------------------------------------------------------------
+6. HUBUNGKAN KE GITHUB & PUSH (Sub-bab 6.6)
+------------------------------------------------------------------------
+# Sebelumnya: buat repo KOSONG di github.com (tanpa README/.gitignore)
+# Nama repo: tugas-pbw-modul5-6
+git remote add origin https://github.com/USERNAME/tugas-pbw-modul5-6.git
+git remote -v
+git push -u origin main --tags
+# Jika muncul jendela login GitHub di browser, login lalu lanjut
+
+------------------------------------------------------------------------
+7. ALUR UPDATE KALAU ADA PERUBAHAN KODE
+------------------------------------------------------------------------
+git status
+git add .
+git commit -m "fix: rapikan tampilan halaman"
+git push origin main
+
+------------------------------------------------------------------------
+8. (OPSIONAL) PUBLIKASI GITHUB PAGES
+------------------------------------------------------------------------
+# Di GitHub: Settings > Pages > Source: "Deploy from a branch"
+# Pilih branch main, folder / (root), lalu Save
+# Tunggu 1-2 menit, situs tampil di https://USERNAME.github.io/tugas-pbw-modul5-6/

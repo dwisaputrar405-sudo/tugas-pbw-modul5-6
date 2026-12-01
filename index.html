@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ridho Dwi Saputra | Tugas Praktikum PBW</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-body border-bottom shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-success" href="#awal">RidhoDS<span class="text-body-secondary">/web</span></a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavigasi">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuNavigasi">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#awal">Awal</a></li>
+          <li class="nav-item"><a class="nav-link" href="#keahlian">Keahlian</a></li>
+          <li class="nav-item"><a class="nav-link" href="#rencana">Rencana Belajar</a></li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Menu Lain</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#pesan">Kirim Pesan</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#panelTugas">Detail Tugas</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="d-flex gap-2">
+          <button class="btn btn-outline-dark btn-sm" id="btnTema" type="button">Mode Gelap</button>
+          <button class="btn btn-success btn-sm" data-bs-toggle="modal" data-bs-target="#modalSalam">Salam Kenal</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+    <div class="alert alert-info alert-dismissible fade show" role="alert">
+      <strong>Info:</strong> Halaman ini adalah hasil Praktikum PBW Modul 05 (Bootstrap 5) dan Modul 06 (Git &amp; GitHub).
+      <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Tutup"></button>
+    </div>
+
+    <section id="awal" class="p-4 p-md-5 mb-4 rounded-4 bg-body-tertiary border">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-5 text-center">
+          <img class="img-fluid rounded-4 shadow" alt="Gambar tulisan Web Dev dan Bootstrap"
+               src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='500' height='300'><rect width='500' height='300' rx='24' fill='%230f766e'/><text x='250' y='135' fill='white' font-family='monospace' font-size='32' text-anchor='middle'>&lt;Web Dev /&gt;</text><text x='250' y='190' fill='white' font-family='monospace' font-size='20' text-anchor='middle'>Bootstrap 5 + GitHub</text></svg>">
+        </div>
+
+        <div class="col-lg-7">
+          <span class="badge bg-dark mb-2">Informatika - Kelas 3C</span>
+          <h1 class="display-6 fw-bold">Perkenalkan, saya Ridho Dwi Saputra</h1>
+          <p class="lead text-body-secondary">
+            Mahasiswa Informatika Fasilkom UNSIKA yang sedang latihan membuat website memakai HTML, CSS, JavaScript, PHP, dan Bootstrap.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#keahlian" class="btn btn-success btn-lg">Lihat Keahlian</a>
+            <a href="#pesan" class="btn btn-outline-dark btn-lg">Kirim Pesan</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="keahlian" class="mb-5">
+      <h2 class="h4 fw-bold mb-3">Keahlian yang Sedang Diasah</h2>
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="card h-100 border-success">
+            <div class="card-body">
+              <h5 class="card-title">Tampilan Web <span class="badge bg-success">Aktif</span></h5>
+              <p class="card-text text-body-secondary">HTML, CSS, dan komponen Bootstrap 5.</p>
+              <div class="progress">
+                <div class="progress-bar bg-success" style="width: 75%">75%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 border-warning">
+            <div class="card-body">
+              <h5 class="card-title">Logika &amp; Server <span class="badge bg-warning text-dark">Latihan</span></h5>
+              <p class="card-text text-body-secondary">JavaScript, PHP, dan MySQL.</p>
+              <div class="progress">
+                <div class="progress-bar bg-warning text-dark" style="width: 50%">50%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 border-dark">
+            <div class="card-header bg-dark text-white fw-semibold">Rencana Semester Ini</div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Latihan grid dan komponen Bootstrap</li>
+              <li class="list-group-item active">Belajar alur kerja Git</li>
+              <li class="list-group-item">Publikasikan proyek ke GitHub</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="rencana" class="mb-5">
+      <h2 class="h4 fw-bold mb-3">Rencana Belajar</h2>
+      <div class="table-responsive">
+        <table class="table table-hover align-middle">
+          <thead class="table-success">
+            <tr>
+              <th>Modul</th>
+              <th>Materi</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Modul 01-02</td>
+              <td>Dasar HTML dan CSS</td>
+              <td><span class="badge bg-success">Tuntas</span></td>
+            </tr>
+            <tr>
+              <td>Modul 03-04</td>
+              <td>Dasar JavaScript dan PHP</td>
+              <td><span class="badge bg-success">Tuntas</span></td>
+            </tr>
+            <tr>
+              <td>Modul 05</td>
+              <td>Framework Bootstrap 5</td>
+              <td><span class="badge bg-warning text-dark">Sedang jalan</span></td>
+            </tr>
+            <tr>
+              <td>Modul 06</td>
+              <td>Git dan GitHub</td>
+              <td><span class="badge bg-dark">Menyusul</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <nav aria-label="Navigasi tabel">
+        <ul class="pagination justify-content-center">
+          <li class="page-item disabled"><a class="page-link" href="#">Mundur</a></li>
+          <li class="page-item active"><a class="page-link" href="#rencana">1</a></li>
+          <li class="page-item"><a class="page-link" href="#pesan">2</a></li>
+          <li class="page-item"><a class="page-link" href="#pesan">Maju</a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <section id="pesan" class="mb-5">
+      <div class="card border-success">
+        <div class="card-header bg-success text-white fw-bold">Kirim Pesan</div>
+        <div class="card-body">
+
+          <form id="formPesan" class="row g-3" novalidate>
+
+            <div class="col-md-6">
+              <div class="form-floating">
+                <input type="text" class="form-control" id="inputNama" placeholder="Nama" required>
+                <label for="inputNama">Nama Kamu</label>
+                <div class="invalid-feedback">Nama harus diisi.</div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="input-group has-validation h-100">
+                <span class="input-group-text">@</span>
+                <input type="text" class="form-control" id="inputGithub" placeholder="Username GitHub" required>
+                <div class="invalid-feedback">Username GitHub harus diisi.</div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="pilihTopik" class="form-label">Tentang apa pesannya?</label>
+              <select class="form-select" id="pilihTopik" required>
+                <option value="" selected disabled>Pilih salah satu...</option>
+                <option>Ajak kerja kelompok</option>
+                <option>Tanya materi praktikum</option>
+                <option>Saran dan masukan</option>
+              </select>
+              <div class="invalid-feedback">Silakan pilih topik pesan.</div>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label d-block">Saya dibalas lewat</label>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="jalurBalas" id="jalurEmail" checked>
+                <label class="form-check-label" for="jalurEmail">Email</label>
+              </div>
+              <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="jalurBalas" id="jalurWA">
+                <label class="form-check-label" for="jalurWA">WhatsApp</label>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <label for="skalaUrgensi" class="form-label">Tingkat urgensi (1-10)</label>
+              <input type="range" class="form-range" min="1" max="10" id="skalaUrgensi">
+            </div>
+
+            <div class="col-12">
+              <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="switchSetuju" required>
+                <label class="form-check-label" for="switchSetuju">Saya sudah memeriksa isian di atas.</label>
+                <div class="invalid-feedback">Aktifkan pernyataan ini sebelum mengirim.</div>
+              </div>
+            </div>
+
+            <div class="col-12 d-flex align-items-center gap-3">
+              <button class="btn btn-success" type="submit" data-bs-toggle="tooltip" data-bs-title="Pastikan semua kolom terisi">Kirim Pesan</button>
+              <div class="spinner-border spinner-border-sm text-success d-none" id="loadingKirim" role="status">
+                <span class="visually-hidden">Sedang mengirim...</span>
+              </div>
+            </div>
+
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <div class="modal fade" id="modalSalam" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Salam kenal!</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body">Senang kamu sudah berkunjung ke halaman tugas praktikum saya.</div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Oke</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="panelTugas">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title">Detail Tugas</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Tutup"></button>
+    </div>
+    <div class="offcanvas-body">
+      <p>Cakupan tugas Praktikum PBW:</p>
+      <ul>
+        <li>Modul 05: Komponen Bootstrap 5</li>
+        <li>Modul 06: Git &amp; GitHub</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="toastBerhasil" class="toast text-bg-success" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body">Pesan lolos validasi dan siap dikirim!</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Tutup"></button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="py-3 border-top text-center text-body-secondary small">
+    Tugas Praktikum Pemrograman Berbasis Platform Web &copy; 2026 | Ridho Dwi Saputra
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    const btnTema = document.getElementById('btnTema');
+    btnTema.addEventListener('click', () => {
+      const root = document.documentElement;
+      const temaGelap = root.getAttribute('data-bs-theme') === 'dark';
+      root.setAttribute('data-bs-theme', temaGelap ? 'light' : 'dark');
+      btnTema.textContent = temaGelap ? 'Mode Gelap' : 'Mode Terang';
+    });
+
+    document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(elemen => new bootstrap.Tooltip(elemen));
+
+    const formPesan = document.getElementById('formPesan');
+    const loadingKirim = document.getElementById('loadingKirim');
+    const toastBerhasil = new bootstrap.Toast(document.getElementById('toastBerhasil'));
+
+    formPesan.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (formPesan.checkValidity()) {
+        loadingKirim.classList.remove('d-none');
+        setTimeout(() => {
+          loadingKirim.classList.add('d-none');
+          toastBerhasil.show();
+        }, 600);
+      }
+      formPesan.classList.add('was-validated');
+    });
+  </script>
+</body>
+</html>
